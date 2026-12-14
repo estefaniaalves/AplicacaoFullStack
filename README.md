@@ -1,7 +1,7 @@
 # Aplicação Full-Stack de Sistema Bancário em Python com Programação Orientada a Objetos
 
 ## Estrutura do Projeto
-### Vamos organizar nosso projeto na seguinte estrutura de pastas e arquivos:
+### O projeto vai ser organizado na seguinte estrutura de pastas e arquivos:
 ```text
 Full_Stack/
 ├── entidades/
