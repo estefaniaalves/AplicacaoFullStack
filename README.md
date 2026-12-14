@@ -5,14 +5,11 @@
 ```text
 Full_Stack/
 ├── entidades/
-│   ├── __init__.py
 │   ├── cliente.py
 │   └── conta.py
 ├── operacoes/
-│   ├── __init__.py
 │   └── banco.py
 ├── utilitarios/
-│   ├── __init__.py
 │   └── exceptions.py
 └── scrip.py
 ```
