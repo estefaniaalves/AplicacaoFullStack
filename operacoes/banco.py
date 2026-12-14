@@ -1,8 +1,7 @@
-# Aplicação Full-Stack de Sistema Bancário em Python com Programação Orientada a Objetos
 # Módulo que define a classe principal do Banco, que gerencia clientes e contas.
 
 # Importa a classe Cliente
-from entidades.cliente import Cliente
+from entidades.clientes import Cliente
 
 # Importa a classe base Conta e suas subclasses (Corrente e Poupança)
 from entidades.conta import Conta, ContaCorrente, ContaPoupanca

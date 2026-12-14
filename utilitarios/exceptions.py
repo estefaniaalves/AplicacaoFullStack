@@ -1,4 +1,3 @@
-# Aplicação Full-Stack de Sistema Bancário em Python com Programação Orientada a Objetos
 # Módulo para exceções customizadas da aplicação.
 
 # Define a exceção para saldo insuficiente em operações de saque

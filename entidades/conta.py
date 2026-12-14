@@ -1,4 +1,3 @@
-# Aplicação Full-Stack de Sistema Bancário em Python com Programação Orientada a Objetos
 # Módulo que define as classes de Conta (Abstrata, Corrente e Poupança).
 
 # Importa a classe base abstrata e o decorador para métodos abstratos

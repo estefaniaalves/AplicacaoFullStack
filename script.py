@@ -1,4 +1,3 @@
-# Aplicação Full-Stack de Sistema Bancário em Python com Programação Orientada a Objetos
 # Módulo Principal da Aplicação
 
 # Importa a classe Banco responsável por gerenciar clientes e contas

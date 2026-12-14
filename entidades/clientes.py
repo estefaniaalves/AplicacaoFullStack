@@ -1,4 +1,3 @@
-# Aplicação Full-Stack de Sistema Bancário em Python com Programação Orientada a Objetos
 # Módulo da Entidade Cliente
 
 # Define a classe Cliente
