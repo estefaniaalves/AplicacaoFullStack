@@ -1,0 +1,2 @@
+# AplicacaoFullStack
+Aplicacao Full Stack
