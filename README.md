@@ -2,8 +2,8 @@
 
 ## Estrutura do Projeto
 ### Vamos organizar nosso projeto na seguinte estrutura de pastas e arquivos:
-
-''' Full_Stack/
+```text
+Full_Stack/
 ├── entidades/
 │   ├── __init__.py
 │   ├── cliente.py
@@ -15,7 +15,7 @@
 │   ├── __init__.py
 │   └── exceptions.py
 └── scrip.py
-'''
+```
 ### Descrição:
 
 entidades/: Contém as classes que representam as entidades de dados do nosso sistema (Cliente, Conta).
