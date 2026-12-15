@@ -21,7 +21,7 @@ operacoes/: Contém a lógica de negócio e as operações principais (a classe 
 
 utilitarios/: Contém utilitários, como exceções customizadas.
 
-projeto_full_stack.py: É o ponto de entrada da nossa aplicação, responsável pela interface com o usuário (CLI - Command Line Interface).
+
 
 
 
